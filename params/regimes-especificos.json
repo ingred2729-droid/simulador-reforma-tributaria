@@ -1,0 +1,1 @@
+﻿{"versao":"2026.08.29","regimes":{"monofasico":{"credito_pleno":false},"reduced_rate":{"aliquota_reduzida_pct":[0,5,10],"credito_pleno":true},"isencao":{"credito_pleno":true},"favorecidos":{"credito_pleno":true}},"imposto_seletivo":{"tabaco":200,"bebidas_alcoolicas":100,"bebidas_acucaradas":30},"cashback":{"ativo":true,"percentual_max_pct":10}}
